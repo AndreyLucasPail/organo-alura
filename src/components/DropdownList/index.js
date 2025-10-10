@@ -3,8 +3,9 @@ import './DropdownList.css'
 const DropdownList = (props) => {
     return (
         <div className="dropdown-list">
-            <select name="" id="">
-                {props.itens.map(item => <option >{item}</option>)}
+            <label>{props.label}</label>
+            <select onChange={event => props.whenChanged(event.target.value)} required={props.isRequired} value={props.value} name="" id="">
+                {props.itens.map(item => <option key={item}>{item}</option>)}
             </select>
         </div>
     )
