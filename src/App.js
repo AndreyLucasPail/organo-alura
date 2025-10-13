@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Banner from './components/Banner/Banner';
 import Form from './components/Form';
 import Team from './components/Team';
+import Footerbar from './components/Footerbar';
 
 function App() {
 
@@ -15,18 +16,24 @@ function App() {
     { name: 'Inovação e Gestão', primaryColor: '#FF8A29', secondaryColor: '#FFEEDF' }
   ];
 
-  const [employee, setEmployee] = useState([]);
+  const [employees, setEmployee] = useState([]);
 
   const handleNewEmployee = (employee) => {
-    console.log(employee);
-    setEmployee([...employee, employee]);
+    setEmployee([...employees, employee]);
   }
 
   return (
     <div className="App">
       <Banner />
-      <Form registerEmployee={employee => handleNewEmployee(employee)} />
-      {teams.map(team => <Team key={team.name} name={team.name} primaryColor={team.primaryColor} secondaryColor={team.secondaryColor} />)}
+      <Form team={teams.map(team => team.name)} registerEmployee={employee => handleNewEmployee(employee)} />
+      {teams.map(team => <Team
+        key={team.name}
+        name={team.name}
+        primaryColor={team.primaryColor}
+        secondaryColor={team.secondaryColor}
+        employees={employees.filter(employee => employee.team === team.name)}
+      />)}
+      <Footerbar />
     </div>
   );
 }
