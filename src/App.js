@@ -22,6 +22,8 @@ function App() {
     setEmployee([...employees, employee]);
   }
 
+  function handleDeleteEmployee(employee) { }
+
   return (
     <div className="App">
       <Banner />
@@ -32,6 +34,7 @@ function App() {
         primaryColor={team.primaryColor}
         secondaryColor={team.secondaryColor}
         employees={employees.filter(employee => employee.team === team.name)}
+        whenDelete={handleDeleteEmployee}
       />)}
       <Footerbar />
     </div>

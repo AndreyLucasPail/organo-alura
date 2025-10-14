@@ -7,7 +7,7 @@ const Team = ({ name, primaryColor, secondaryColor, employees, whenDelete }) => 
         employees.length > 0 && <section className='team' style={{ backgroundColor: secondaryColor }}>
             <h3 style={{ borderColor: primaryColor }}>{name}</h3>
             <div className='employees'>
-                {props.employees.map(employee => {
+                {employees.map(employee => {
                     return <Employee
                         key={employee.name}
                         primaryColor={primaryColor}
