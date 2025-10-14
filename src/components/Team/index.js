@@ -1,19 +1,22 @@
 import Employee from '../Employee';
 import './Team.css'
 
-const Team = (props) => {
+const Team = ({ name, primaryColor, secondaryColor, employees, whenDelete }) => {
 
     return (
-        props.employees.length > 0 && <section className='team' style={{ backgroundColor: props.secondaryColor }}>
-            <h3 style={{ borderColor: props.primaryColor }}>{props.name}</h3>
+        employees.length > 0 && <section className='team' style={{ backgroundColor: secondaryColor }}>
+            <h3 style={{ borderColor: primaryColor }}>{name}</h3>
             <div className='employees'>
-                {props.employees.map(employee => <Employee
-                    key={employee.name}
-                    primaryColor={props.primaryColor}
-                    name={employee.name}
-                    role={employee.role}
-                    image={employee.image}
-                />)}
+                {props.employees.map(employee => {
+                    return <Employee
+                        key={employee.name}
+                        primaryColor={primaryColor}
+                        name={employee.name}
+                        role={employee.role}
+                        image={employee.image}
+                        whenDelete={whenDelete}
+                    />
+                })}
             </div>
         </section>
     );
