@@ -23,168 +23,192 @@ function App() {
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[0].name
+      team: teams[0].name,
+      favorite: false,
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[0].name
+      team: teams[0].name,
+      favorite: false,
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[0].name
+      team: teams[0].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[0].name
+      team: teams[0].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[1].name
+      team: teams[1].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[1].name
+      team: teams[1].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[1].name
+      team: teams[1].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[1].name
+      team: teams[1].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[2].name
+      team: teams[2].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[2].name
+      team: teams[2].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[2].name
+      team: teams[2].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[2].name
+      team: teams[2].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[3].name
+      team: teams[3].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[3].name
+      team: teams[3].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[3].name
+      team: teams[3].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[3].name
+      team: teams[3].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[4].name
+      team: teams[4].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[4].name
+      team: teams[4].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[4].name
+      team: teams[4].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[4].name
+      team: teams[4].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'JULIANA AMOASEI',
       role: 'Desenvolvedora de software e instrutora',
       image: 'https://www.alura.com.br/assets/img/lideres/juliana-amoasei.1647533644.jpeg',
-      team: teams[5].name
+      team: teams[5].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'DANIEL ARTINE',
       role: 'Engenheiro de Software na Stone Age',
       image: 'https://www.alura.com.br/assets/img/lideres/daniel-artine.1647533644.jpeg',
-      team: teams[5].name
+      team: teams[5].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'GUILHERME LIMA',
       role: 'Desenvolvedor Python e JavaScript na Alura',
       image: '	https://www.alura.com.br/assets/img/lideres/guilherme-lima.1647533644.jpeg',
-      team: teams[5].name
+      team: teams[5].name,
+      favorite: false
     },
     {
       id: uuidv4(),
       name: 'PAULO SILVEIRA',
       role: 'Hipster e CEO da Alura',
       image: 'https://www.alura.com.br/assets/img/lideres/paulo-silveira.1647533644.jpeg',
-      team: teams[5].name
+      team: teams[5].name,
+      favorite: false
     },
   ]);
 
@@ -211,6 +235,15 @@ function App() {
     setTeams([...teams, { ...newTeam, id: uuidv4() }]);
   }
 
+  function handleFavoriteEmployee(id) {
+    setEmployees(employees.map(employee => {
+      if (employee.id === id) {
+        return { ...employee, favorite: !employee.favorite };
+      }
+      return employee;
+    }));
+  }
+
   return (
     <div className="App">
       <Banner />
@@ -220,11 +253,13 @@ function App() {
         registerEmployee={employee => handleNewEmployee(employee)}
       />
       {teams.map(team => <Team
+
         key={team.name}
         name={team.name}
         color={team.color}
         employees={employees.filter(employee => employee.team === team.name)}
         whenDelete={handleDeleteEmployee}
+        whenFavorite={handleFavoriteEmployee}
         changeColor={handleChangeTeamColor}
         id={team.id}
       />)}

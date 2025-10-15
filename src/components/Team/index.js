@@ -2,7 +2,7 @@ import Employee from '../Employee';
 import './Team.css'
 import hexToRgba from 'hex-to-rgba';
 
-const Team = ({ name, color, employees, whenDelete, changeColor, id }) => {
+const Team = ({ name, color, employees, whenDelete, changeColor, id, whenFavorite }) => {
 
     return (
         employees.length > 0 && <section className='team' style={{ backgroundColor: hexToRgba(color, '0.6') }}>
@@ -18,6 +18,7 @@ const Team = ({ name, color, employees, whenDelete, changeColor, id }) => {
                         image={employee.image}
                         whenDelete={whenDelete}
                         id={employee.id}
+                        whenFavorite={whenFavorite}
                     />
                 })}
             </div>
