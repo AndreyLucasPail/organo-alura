@@ -1,14 +1,15 @@
-.text-input {
+.input-text,
+.input-color {
     margin: 24px 0;
 }
 
-.text-input label {
+.input-text label {
     display: block;
     font-size: 24px;
     margin-bottom: 8px;
 }
 
-.text-input input {
+.input-text input {
     width: 100%;
     background-color: #fff;
     font-size: 18px;
@@ -18,4 +19,9 @@
     padding: 24px;
     box-sizing: border-box;
     border-radius: 8px;
+}
+
+.input-color input {
+    padding: 5px 24px;
+    height: 50px;
 }

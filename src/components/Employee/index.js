@@ -1,11 +1,15 @@
 import './Employee.css';
 import { AiFillCloseCircle } from "react-icons/ai";
 
-const Employee = ({ name, role, image, primaryColor, whenDelete }) => {
+const Employee = ({ name, role, id, image, color, whenDelete }) => {
     return (
         <div className='employee'>
-            <AiFillCloseCircle size={25} className='delete' onClick={() => whenDelete(name)} />
-            <div className='header' style={{ backgroundColor: primaryColor }}>
+            <AiFillCloseCircle
+                size={25}
+                className='delete'
+                onClick={() => whenDelete(id)}
+            />
+            <div className='header' style={{ backgroundColor: color }}>
                 <img src={image} alt={name} />
             </div>
             <div className='footer'>
